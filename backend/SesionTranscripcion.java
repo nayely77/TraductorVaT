@@ -1,3 +1,5 @@
+package backend;
+
 import java.io.*;
 import java.util.*;
 import java.util.Date;
@@ -10,12 +12,11 @@ import java.util.ArrayList;
 public class SesionTranscripcion {
 
     public int id;
-    public Date fechaHoraInicio; // Corregido de 'DateTime' a 'Date'
-    public int duracionMinutos;   // Corregido de 'integer' a 'int'
-    public String estado;        // Corregido de 'string' a 'String'
-    // El 'void Attribute4' fue eliminado
+    public Date fechaHoraInicio; 
+    public int duracionMinutos; 
+    public String estado;       
 
-    // Relaciones (corregidas las notaciones 1 y 1...*):
+    // Relaciones:
     public Usuario usuario; 
     public DispositivosEntrada dispositivo;
     public HistorialSesion historial;

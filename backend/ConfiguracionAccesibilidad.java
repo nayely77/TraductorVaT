@@ -1,8 +1,11 @@
+package backend;
+
 import java.io.*;
 import java.util.*;
 
 /**
  * Representa la configuración de accesibilidad de un usuario.
+ * (HU03 - RF03)
  */
 public class ConfiguracionAccesibilidad {
 
@@ -10,7 +13,7 @@ public class ConfiguracionAccesibilidad {
     public String tamañoFuente;
     public String colorTexto;
     public String colorFondo;
-    public int velocidadActualizacion; // Corregido de 'integer' a 'int'
+    public int velocidadActualizacion;
 
     /**
      * Constructor por defecto

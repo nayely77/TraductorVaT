@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d6efd;
+}
+
+header {
+    background: #084298;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.main-panel {
+    background: white;
+    flex: 3;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.accessibility {
+    background: white;
+    flex: 1;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#startBtn, #saveBtn {
+    padding: 12px;
+    font-size: 16px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+#status {
+    font-weight: bold;
+}
+
+#transcription {
+    border: 2px dashed #999;
+    padding: 15px;
+    min-height: 200px;
+    font-size: 26px;
+    margin-bottom: 10px;
+}

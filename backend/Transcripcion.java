@@ -1,3 +1,5 @@
+package backend;
+
 import java.io.*;
 import java.util.*;
 
@@ -7,7 +9,7 @@ import java.util.*;
 public class Transcripcion {
 
     public int id;
-    public String generado; // Corregido de 'string' a 'String'
+    public String generado;
 
     /**
      * Constructor por defecto

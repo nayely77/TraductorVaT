@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Transcripción en Tiempo Real</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>🎙️Sistema de Transcripción en Tiempo Real</h1>
+</header>
+
+<main class="container">
+
+    <section class="main-panel">
+        <button id="startBtn">▶ Iniciar Transcripción</button>
+        <p id="status">Estado: Detenido</p>
+
+        <div id="transcription">
+            El texto transcrito aparecerá aquí...
+        </div>
+
+        <select id="fileType">
+            <option value="txt">TXT</option>
+            <option value="pdf">PDF</option>
+            <option value="docx">DOCX</option>
+        </select>
+
+        <button id="saveBtn">💾 Guardar</button>
+    </section>
+
+    <aside class="accessibility">
+        <h2>Accesibilidad</h2>
+
+        <label>Tamaño de fuente</label>
+        <select id="fontSize">
+            <option value="16px">Pequeño</option>
+            <option value="20px">Mediano</option>
+            <option value="26px" selected>Grande</option>
+            <option value="32px">Extra grande</option>
+        </select>
+
+        <button id="contrastBtn">Alto Contraste</button>
+        <button id="nightBtn">Modo Nocturno</button>
+    </aside>
+
+</main>
+
+<!-- LIBRERÍAS (ORDEN CRÍTICO) -->
+<script src="libs/jspdf.umd.min.js"></script>
+<script src="libs/docx.umd.js"></script>
+
+<script src="app.js"></script>
+
+</body>
+</html>
